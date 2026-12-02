@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:28:32.450Z",
+  "updatedAt": "2026-12-02T17:58:46.744Z",
   "source": "https://camau.gov.vn/media",
   "categories": [
     {
@@ -50,8 +50,20 @@
   ],
   "videos": [
     {
+      "id": "kcOr1Ue0qqI",
+      "title": "Cà Mau có 1.729 lao động đi làm việc ở nước ngoài theo hợp đồng",
+      "date": "2026-12-02",
+      "category": "moi-nhat"
+    },
+    {
       "id": "r4Zp8AGvjgA",
       "title": "Nghiên cứu hợp tác phát triển bóng đá trẻ, hướng đến chuyên nghiệp",
+      "date": "2026-12-01",
+      "category": "moi-nhat"
+    },
+    {
+      "id": "qMEhj9iILJs",
+      "title": "Hội nghị toàn quốc về hoàn thiện vị trí việc làm trong hệ thống chính trị gắn với xây dựng đội ngũ cán bộ và quản lý biên chế",
       "date": "2026-12-01",
       "category": "moi-nhat"
     },
