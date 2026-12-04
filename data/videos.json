@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:58:00.159Z",
+  "updatedAt": "2026-12-04T06:52:03.625Z",
   "source": "https://camau.gov.vn/media",
   "categories": [
     {
@@ -50,8 +50,26 @@
   ],
   "videos": [
     {
+      "id": "AuBZnTC1WTU",
+      "title": "Lãnh đạo UBND tỉnh đối thoại với doanh nghiệp, nhà đầu tư, hợp tác xã năm 2026",
+      "date": "2026-12-04",
+      "category": "moi-nhat"
+    },
+    {
       "id": "4QFaH7zUTvw",
       "title": "Rà soát nội dung trước khi ký hợp đồng xây dựng nhà máy xử lý nước tại xã Khánh An",
+      "date": "2026-12-03",
+      "category": "moi-nhat"
+    },
+    {
+      "id": "bdaIBEtNyK0",
+      "title": "Rà soát phương án thi công Đền tưởng niệm Anh hùng liệt sĩ và người có công",
+      "date": "2026-12-03",
+      "category": "moi-nhat"
+    },
+    {
+      "id": "MpO4PuHtdsM",
+      "title": "Tập trung tháo gỡ khó khăn cho các dự án tồn đọng, kéo dài",
       "date": "2026-12-03",
       "category": "moi-nhat"
     },
