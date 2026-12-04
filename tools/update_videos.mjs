@@ -151,12 +151,15 @@ if (parsed.length === 0) {
   console.error('Không tìm thấy video nào trong trang. Cấu trúc trang có thể đã đổi - giữ nguyên data/videos.json.');
   process.exit(1);
 }
+const sameContent = (a, b) => JSON.stringify({ ...a, updatedAt: null }) === JSON.stringify({ ...b, updatedAt: null });
 const existing = JSON.parse(await readFile(DATA_FILE, 'utf8'));
 const { data, stats } = merge(existing, parsed);
 
 console.log(`Đọc được ${parsed.length} video; thêm mới ${stats.added}, cập nhật ${stats.updated}; tổng ${stats.total}.`);
 if (DRY) {
   for (const v of parsed) console.log(` - [${v.group || 'Mới nhất'}] ${v.date} ${v.id} ${v.title.slice(0, 60)}`);
+} else if (sameContent(existing, data)) {
+  console.log('Không có video mới - giữ nguyên', path.relative(process.cwd(), DATA_FILE));
 } else {
   await writeFile(DATA_FILE, JSON.stringify(data, null, 2) + '\n', 'utf8');
   console.log('Đã ghi', path.relative(process.cwd(), DATA_FILE));
