@@ -145,6 +145,7 @@ for (const d of details) {
   add[d.kind].push(d.a);
 }
 
+const sameContent = (a, b) => JSON.stringify({ ...a, updatedAt: null }) === JSON.stringify({ ...b, updatedAt: null });
 const byDate = (a, b) => (b.date || '').localeCompare(a.date || '') || Number(b.id) - Number(a.id);
 const merged = {
   updatedAt: new Date().toISOString(),
@@ -157,6 +158,8 @@ console.log(`Đọc ${okPages}/${SOURCES.length} trang; thấy ${found.news.size
 if (failed && failed === batch.length) { console.error('Tất cả bài mới đều lỗi - không ghi file.'); process.exit(1); }
 if (DRY) {
   for (const a of [...add.news, ...add.tourism]) console.log(` + ${a.date} [${a.cat}] ${a.title.slice(0, 70)}`);
+} else if (sameContent(existing, merged)) {
+  console.log('Không có tin mới - giữ nguyên', path.relative(process.cwd(), DATA_FILE));
 } else {
   await writeFile(DATA_FILE, JSON.stringify(merged, null, 2) + '\n', 'utf8');
   console.log('Đã ghi', path.relative(process.cwd(), DATA_FILE));
