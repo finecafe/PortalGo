@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:29:28.226Z",
+  "updatedAt": "2026-12-05T14:24:00.345Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -21,6 +21,26 @@
       "cat": "tin-van",
       "catName": "",
       "url": "https://camau.gov.vn/tin-van/thang-hanh-dong-quoc-gia-phong-chong-hiv-aids-nam-2026-dien-ra-tu-ngay-10-11-den-ngay-10-12-2026-308162"
+    },
+    {
+      "id": "308433",
+      "title": "Bổ nhiệm đồng chí Nguyễn Tấn Lực giữ chức Giám đốc Sở Y tế",
+      "summary": "Chiều 04/12, UBND tỉnh tổ chức hội nghị công bố quyết định bổ nhiệm đồng chí Nguyễn Tấn Lực, quyền Giám đốc Sở Y tế, giữ chức Giám đốc Sở Y tế. Phó Chủ tịch UBND tỉnh Nguyễn Minh Luân tham dự và trao quyết định bổ nhiệm, với thời hạn 5 năm.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/11_wm.639320873159578158.jpg",
+      "date": "2026-12-05T17:09",
+      "cat": "tin-tuc-su-kien",
+      "catName": "Tin tức – Sự kiện",
+      "url": "https://camau.gov.vn/tin-tuc-su-kien/bo-nhiem-dong-chi-nguyen-tan-luc-giu-chuc-giam-doc-so-y-te-308433"
+    },
+    {
+      "id": "308432",
+      "title": "Phó Chủ tịch UBND tỉnh tiếp Tổng Lãnh sự Việt Nam tại Sihanoukville",
+      "summary": "Chiều 04/12, Phó Chủ tịch UBND tỉnh Ngô Vũ Thăng tiếp đoàn công tác do Tổng Lãnh sự Việt Nam tại Sihanoukville, Vương quốc Campuchia Nguyễn Trung Hiếu làm trưởng đoàn. Hai bên trao đổi về hợp tác kinh tế, thương mại, thủy sản, du lịch và công tác chăm lo cộng đồng người gốc Việt tại Campuchia.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC02760_wm.639320866348870414.jpg",
+      "date": "2026-12-05T17:01",
+      "cat": "van-hoa-xa-hoi",
+      "catName": "Văn hóa – Xã hội",
+      "url": "https://camau.gov.vn/van-hoa-xa-hoi/pho-chu-tich-ubnd-tinh-tiep-tong-lanh-su-viet-nam-tai-sihanoukville-308432"
     },
     {
       "id": "308430",
@@ -1181,26 +1201,6 @@
       "cat": "kinh-te",
       "catName": "Kinh tế",
       "url": "https://camau.gov.vn/kinh-te/tap-trung-thao-go-kho-khan-phan-dau-hoan-thanh-cac-chi-tieu-kinh-te-xa-hoi-nam-2026-308055"
-    },
-    {
-      "id": "308054",
-      "title": "Rà soát công tác hậu cần phục vụ Festival Tôm Cà Mau lần thứ II năm 2026",
-      "summary": "Sáng 20/11, Phó Chủ tịch Thường trực UBND tỉnh Lâm Văn Bi chủ trì buổi làm việc với các sở, ngành, đơn vị liên quan để rà soát công tác hậu cần phục vụ Festival Tôm Cà Mau lần thứ II năm 2026. Phó Chủ tịch Thường trực UBND tỉnh yêu cầu chuẩn bị chu đáo việc đón tiếp đại biểu, bảo đảm hạ tầng kỹ thuậ",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/11/74_wm.639307828599952201.jpg",
-      "date": "2026-11-20T14:48",
-      "cat": "kinh-te",
-      "catName": "Kinh tế",
-      "url": "https://camau.gov.vn/kinh-te/ra-soat-cong-tac-hau-can-phuc-vu-festival-tom-ca-mau-lan-thu-ii-nam-2026-308054"
-    },
-    {
-      "id": "308052",
-      "title": "Phó Bí thư Thường trực Tỉnh ủy Đặng Văn Dũng khảo sát công trình nâng cấp Công viên 1/5",
-      "summary": "Sáng 20/11, Ủy viên Ban Chấp hành Trung ương Đảng, Phó Bí thư Thường trực Tỉnh ủy Đặng Văn Dũng khảo sát công trình cải tạo, nâng cấp Công viên 1/5 tại phường Bạc Liêu. Đồng chí yêu cầu địa phương bám sát tiến độ, bảo đảm chất lượng thi công và nghiên cứu phương án bố trí tượng tưởng niệm phù hợp vớ",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/11/DSC08562_wm.639307821283466353.jpg",
-      "date": "2026-11-20T14:39",
-      "cat": "tin-tuc-su-kien",
-      "catName": "Tin tức – Sự kiện",
-      "url": "https://camau.gov.vn/tin-tuc-su-kien/pho-bi-thu-thuong-truc-tinh-uy-dang-van-dung-khao-sat-cong-trinh-nang-cap-cong-vien-1-5-308052"
     }
   ],
   "tourism": [
