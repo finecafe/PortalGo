@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:38:27.628Z",
+  "updatedAt": "2026-12-09T16:46:16.483Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -43,6 +43,26 @@
       "url": "https://camau.gov.vn/tin-van/thang-hanh-dong-quoc-gia-phong-chong-hiv-aids-nam-2026-dien-ra-tu-ngay-10-11-den-ngay-10-12-2026-308162"
     },
     {
+      "id": "308526",
+      "title": "Đẩy nhanh tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ",
+      "summary": "Sáng 09/12, Phó Thủ tướng Chính phủ Phạm Thị Thanh Trà chủ trì hội nghị tổng kết nhiệm vụ năm 2026, sơ kết giai đoạn 1 Chiến dịch 500 ngày đêm về tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ. Hội nghị tập trung đánh giá kết quả, tháo gỡ khó khăn và xác định nhiệm vụ trọng tâm năm 2027.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC02840_wm.639324222091162446.jpg",
+      "date": "2026-12-09T14:11",
+      "cat": "tin-tuc-su-kien",
+      "catName": "Tin tức – Sự kiện",
+      "url": "https://camau.gov.vn/tin-tuc-su-kien/day-nhanh-tim-kiem-quy-tap-va-xac-dinh-danh-tinh-hai-cot-liet-si-308526"
+    },
+    {
+      "id": "308525",
+      "title": "Khai mạc Kỳ họp thứ 8, HĐND tỉnh khóa XI",
+      "summary": "Sáng 09/12, HĐND tỉnh Cà Mau khóa XI, nhiệm kỳ 2026 - 2031 khai mạc Kỳ họp thứ 8. Kỳ họp tập trung đánh giá tình hình kinh tế - xã hội năm 2026, xác định nhiệm vụ năm 2027 và xem xét, quyết nghị các nội dung quan trọng thuộc thẩm quyền, phục vụ yêu cầu phát triển của tỉnh.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC07157_wm.639324213832719036.jpg",
+      "date": "2026-12-09T13:58",
+      "cat": "hoat-dong-lanh-dao-tinh",
+      "catName": "",
+      "url": "https://camau.gov.vn/hoat-dong-lanh-dao-tinh/khai-mac-ky-hop-thu-8-hdnd-tinh-khoa-xi-308525"
+    },
+    {
       "id": "308517",
       "title": "Kiểm điểm công tác năm 2026, xác định nhiệm vụ trọng tâm năm 2027",
       "summary": "Chiều 08/12, Tỉnh ủy, UBND tỉnh tổ chức hội nghị kiểm điểm công tác lãnh đạo, chỉ đạo, điều hành phát triển kinh tế - xã hội và xây dựng hệ thống chính trị năm 2026. Hội nghị đánh giá kết quả, hạn chế và xác định nhiệm vụ, giải pháp trọng tâm năm 2027, yêu cầu triển khai ngay từ đầu năm.",
@@ -51,6 +71,16 @@
       "cat": "tin-tuc-su-kien",
       "catName": "Tin tức – Sự kiện",
       "url": "https://camau.gov.vn/tin-tuc-su-kien/kiem-diem-cong-tac-nam-2026-xac-dinh-nhiem-vu-trong-tam-nam-2027-308517"
+    },
+    {
+      "id": "308527",
+      "title": "Phát động cuộc thi trực tuyến tìm hiểu pháp luật về giáo dục nghề nghiệp năm 2026",
+      "summary": "Ban Tổ chức Cuộc thi trực tuyến tìm hiểu chính sách, pháp luật về giáo dục nghề nghiệp năm 2026 vừa phát động cuộc thi trên địa bàn tỉnh Cà Mau. Cuộc thi nhằm nâng cao nhận thức, trách nhiệm trong thực hiện chính sách, pháp luật về giáo dục nghề nghiệp, góp phần phát triển hệ thống giáo dục nghề ngh",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/20.639324237975925469.jpg",
+      "date": "2026-12-09T08:00",
+      "cat": "chinh-sach-phap-luat",
+      "catName": "Chính sách – Pháp luật",
+      "url": "https://camau.gov.vn/chinh-sach-phap-luat/phat-dong-cuoc-thi-truc-tuyen-tim-hieu-phap-luat-ve-giao-duc-nghe-nghiep-nam-2026-308527"
     },
     {
       "id": "308494",
@@ -171,6 +201,16 @@
       "cat": "tin-van",
       "catName": "",
       "url": "https://camau.gov.vn/tin-van/ubnd-tinh-vua-bao-cao-tra-loi-y-kien-kien-nghi-cua-cu-tri-truoc-ky-hop-thu-8-hdnd-tinh-khoa-xi-n-308472"
+    },
+    {
+      "id": "308528",
+      "title": "Khảo sát ý kiến Nhân dân về hiệu quả thực hiện các chính sách dân sinh",
+      "summary": "Ban Tuyên giáo Tỉnh ủy xây dựng kế hoạch điều tra dư luận xã hội về mức độ tiếp cận thông tin, sự hài lòng và nhận định của Nhân dân đối với việc thực hiện các chủ trương, chính sách dân sinh. Cuộc điều tra dự kiến triển khai trực tuyến từ ngày 09 đến ngày 11/12/2026 trên địa bàn tỉnh.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/dan sinh.639324244946343949.png",
+      "date": "2026-12-07T14:49",
+      "cat": "van-hoa-xa-hoi",
+      "catName": "Văn hóa – Xã hội",
+      "url": "https://camau.gov.vn/van-hoa-xa-hoi/khao-sat-y-kien-nhan-dan-ve-hieu-qua-thuc-hien-cac-chinh-sach-dan-sinh-308528"
     },
     {
       "id": "308467",
@@ -1161,46 +1201,6 @@
       "cat": "tin-van",
       "catName": "",
       "url": "https://camau.gov.vn/tin-van/ubnd-tinh-vua-co-bao-cao-gui-hoi-dong-nhan-dan-tinh-ve-ket-qua-giai-quyet-kien-nghi-cua-cu-tri-t-308163"
-    },
-    {
-      "id": "308160",
-      "title": "Trung tâm Phát triển quỹ đất tỉnh đã có thông báo cho thuê 46 cơ sở nhà, đất tại các phường An Xuyên, Vĩnh Trạch, Tân Thành, Bạc Liêu, Hiệp Thành, Giá Rai, Láng Tròn theo phương thức chào giá cạnh tranh và niên yết giá.",
-      "summary": "Trung tâm Phát triển quỹ đất tỉnh đã có thông báo cho thuê 46 cơ sở nhà, đất tại các phường An Xuyên, Vĩnh Trạch, Tân Thành, Bạc Liêu, Hiệp Thành, Giá Rai, Láng Tròn theo phương thức chào giá cạnh tranh và niên yết giá.",
-      "image": "http://camau.gov.vn/",
-      "date": "2026-11-23T22:56",
-      "cat": "tin-van",
-      "catName": "",
-      "url": "https://camau.gov.vn/tin-van/trung-tam-phat-trien-quy-dat-tinh-da-co-thong-bao-cho-thue-46-co-so-nha-dat-tai-cac-phuong-an-xu-308160"
-    },
-    {
-      "id": "308159",
-      "title": "Sở Tài chính đã ban hành Thông báo công bố rộng rãi thông tin danh mục dự án kêu gọi đầu tư trên địa bàn tỉnh; trong đó, kêu gọi đầu tư Dự án Khu nuôi trồng thủy sản công nghệ cao tập trung tại khu vực bãi bồi ven biển tỉnh Cà Mau.",
-      "summary": "Sở Tài chính đã ban hành Thông báo công bố rộng rãi thông tin danh mục dự án kêu gọi đầu tư trên địa bàn tỉnh; trong đó, kêu gọi đầu tư Dự án Khu nuôi trồng thủy sản công nghệ cao tập trung tại khu vực bãi bồi ven biển tỉnh Cà Mau.",
-      "image": "http://camau.gov.vn/",
-      "date": "2026-11-23T22:56",
-      "cat": "tin-van",
-      "catName": "",
-      "url": "https://camau.gov.vn/tin-van/so-tai-chinh-da-ban-hanh-thong-bao-cong-bo-rong-rai-thong-tin-danh-muc-du-an-keu-goi-dau-tu-tren-308159"
-    },
-    {
-      "id": "308158",
-      "title": "Chủ tịch UBND tỉnh vừa chỉ đạo tăng cường ngăn ngừa, xử lý hoạt động tuyển chọn, thu tiền trái phép trong lĩnh vực đưa người lao động đi làm việc ở nước ngoài theo hợp đồng.",
-      "summary": "Chủ tịch UBND tỉnh vừa chỉ đạo tăng cường ngăn ngừa, xử lý hoạt động tuyển chọn, thu tiền trái phép trong lĩnh vực đưa người lao động đi làm việc ở nước ngoài theo hợp đồng.",
-      "image": "http://camau.gov.vn/",
-      "date": "2026-11-23T22:56",
-      "cat": "tin-van",
-      "catName": "",
-      "url": "https://camau.gov.vn/tin-van/chu-tich-ubnd-tinh-vua-chi-dao-tang-cuong-ngan-ngua-xu-ly-hoat-dong-tuyen-chon-thu-tien-trai-phe-308158"
-    },
-    {
-      "id": "308157",
-      "title": "Chủ tịch UBND tỉnh chỉ đạo triển khai công tác phòng, chống rửa tiền, tài trợ khủng bố và tài trợ phổ biến vũ khí hủy diệt hàng loạt đối với các hội, quỹ trên địa bàn tỉnh.",
-      "summary": "Chủ tịch UBND tỉnh chỉ đạo triển khai công tác phòng, chống rửa tiền, tài trợ khủng bố và tài trợ phổ biến vũ khí hủy diệt hàng loạt đối với các hội, quỹ trên địa bàn tỉnh.",
-      "image": "http://camau.gov.vn/",
-      "date": "2026-11-23T22:55",
-      "cat": "tin-van",
-      "catName": "",
-      "url": "https://camau.gov.vn/tin-van/chu-tich-ubnd-tinh-chi-dao-trien-khai-cong-tac-phong-chong-rua-tien-tai-tro-khung-bo-va-tai-tro--308157"
     }
   ],
   "tourism": [
