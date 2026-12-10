@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:46:09.592Z",
+  "updatedAt": "2026-12-10T06:53:39.443Z",
   "source": "https://camau.gov.vn/media",
   "categories": [
     {
@@ -49,6 +49,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "N6A8mFZ5ZCA",
+      "title": "HĐND tỉnh thông qua 19 nghị quyết tại Kỳ họp thứ 8",
+      "date": "2026-12-10",
+      "category": "moi-nhat"
+    },
     {
       "id": "pQqXVgym_rU",
       "title": "Khai mạc Kỳ họp thứ 8, HĐND tỉnh khóa XI, nhiệm kỳ 2026 - 2031",
