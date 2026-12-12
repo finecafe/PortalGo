@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:10:13.683Z",
+  "updatedAt": "2026-12-12T07:44:23.510Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -31,6 +31,26 @@
       "cat": "tin-van",
       "catName": "",
       "url": "https://camau.gov.vn/tin-van/cuoc-thi-truc-tuyen-tim-hieu-chinh-sach-phap-luat-ve-giao-duc-nghe-nghiep-tren-dia-ban-tinh-ca-m-308471"
+    },
+    {
+      "id": "308599",
+      "title": "Cà Mau và Đại học Kinh tế Thành phố Hồ Chí Minh triển khai hợp tác năm 2027",
+      "summary": "Chiều 11/12, tại Thành phố Hồ Chí Minh, UBND tỉnh Cà Mau phối hợp với Đại học Kinh tế Thành phố Hồ Chí Minh tổ chức hội nghị sơ kết hợp tác năm 2026, triển khai kế hoạch năm 2027. Hai bên tiếp tục tập trung đào tạo nhân lực, nghiên cứu khoa học, chuyển giao tri thức và tư vấn chính sách.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/12 21_wm.639326617586795697.jpg",
+      "date": "2026-12-12T08:45",
+      "cat": "tin-tuc-su-kien",
+      "catName": "Tin tức – Sự kiện",
+      "url": "https://camau.gov.vn/tin-tuc-su-kien/ca-mau-va-dai-hoc-kinh-te-thanh-pho-ho-chi-minh-trien-khai-hop-tac-nam-2027-308599"
+    },
+    {
+      "id": "308598",
+      "title": "Nâng cao chất lượng cải cách thủ tục hành chính và chuyển đổi số",
+      "summary": "Chiều 11/12, Ban Thường vụ Tỉnh ủy tổ chức hội nghị chuyên đề về giải pháp nâng cao chất lượng cải cách thủ tục hành chính và chuyển đổi số trên địa bàn tỉnh. Hội nghị tập trung thảo luận việc cắt giảm thủ tục, khai thác dữ liệu và đổi mới phương thức phục vụ người dân, doanh nghiệp.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/12 11_wm.639326608739872105.jpg",
+      "date": "2026-12-12T08:31",
+      "cat": "chinh-sach-phap-luat",
+      "catName": "Chính sách – Pháp luật",
+      "url": "https://camau.gov.vn/chinh-sach-phap-luat/nang-cao-chat-luong-cai-cach-thu-tuc-hanh-chinh-va-chuyen-doi-so-308598"
     },
     {
       "id": "308592",
@@ -1181,26 +1201,6 @@
       "cat": "kinh-te",
       "catName": "Kinh tế",
       "url": "https://camau.gov.vn/kinh-te/be-mac-festival-tom-va-cac-hoat-dong-chao-mung-ngay-van-hoa-viet-nam-nam-2026-308196"
-    },
-    {
-      "id": "308195",
-      "title": "Chủ tịch HĐND tỉnh Phạm Văn Thiều tham quan khu trưng bày sản phẩm OCOP",
-      "summary": "Tối 25/11, Phó Bí thư Tỉnh ủy, Chủ tịch HĐND tỉnh Phạm Văn Thiều tham quan khu trưng bày sản phẩm OCOP thuộc chuỗi hoạt động chào mừng Ngày Văn hóa Việt Nam và Festival Tôm Cà Mau lần thứ II năm 2026. Tại các gian hàng, đồng chí thăm hỏi tình hình kinh doanh, trao đổi về xúc tiến thương mại và kết n",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/11/DSC05527_wm.639312762796723857.jpg",
-      "date": "2026-11-26T07:53",
-      "cat": "kinh-te",
-      "catName": "Kinh tế",
-      "url": "https://camau.gov.vn/kinh-te/chu-tich-hdnd-tinh-pham-van-thieu-tham-quan-khu-trung-bay-san-pham-ocop-308195"
-    },
-    {
-      "id": "308194",
-      "title": "Rà soát công tác chuẩn bị sự kiện “Xin chào Cà Mau” tại Hà Nội",
-      "summary": "Chiều 25/11, Phó Bí thư Thường trực Tỉnh ủy Đặng Văn Dũng chủ trì buổi làm việc về công tác chuẩn bị sự kiện “Xin chào Cà Mau” tại Hà Nội. Đồng chí yêu cầu hoàn thiện chương trình, rà soát sản phẩm trưng bày và tăng cường kết nối doanh nghiệp, xúc tiến thương mại, thu hút đầu tư.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/11/DSC02354_wm.639312757553968368.jpg",
-      "date": "2026-11-26T07:46",
-      "cat": "kinh-te",
-      "catName": "Kinh tế",
-      "url": "https://camau.gov.vn/kinh-te/ra-soat-cong-tac-chuan-bi-su-kien-xin-chao-ca-mau-tai-ha-noi-308194"
     }
   ],
   "tourism": [
