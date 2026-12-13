@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:09:49.342Z",
+  "updatedAt": "2026-12-13T13:29:48.467Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -61,6 +61,16 @@
       "cat": "van-hoa-xa-hoi",
       "catName": "Văn hóa – Xã hội",
       "url": "https://camau.gov.vn/van-hoa-xa-hoi/gan-200-van-dong-vien-tham-gia-hoi-thao-chao-mung-ngay-truyen-thong-cach-mang-tinh-ca-mau-308607"
+    },
+    {
+      "id": "308606",
+      "title": "Dâng hương tưởng nhớ 10 anh hùng liệt sĩ khởi nghĩa Hòn Khoai",
+      "summary": "Sáng 12/12, đoàn đại biểu do Bí thư Tỉnh ủy Nguyễn Hồ Hải làm trưởng đoàn đến viếng, dâng hương tại Đền thờ 10 anh hùng liệt sĩ khởi nghĩa Hòn Khoai. Hoạt động nhân kỷ niệm 86 năm Ngày truyền thống cách mạng của Đảng bộ, quân và dân tỉnh Cà Mau và 80 năm Ngày Toàn quốc kháng chiến.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/1000067888_wm.639326874284798049.jpg",
+      "date": "2026-12-12T15:52",
+      "cat": "tin-tuc-su-kien",
+      "catName": "Tin tức – Sự kiện",
+      "url": "https://camau.gov.vn/tin-tuc-su-kien/dang-huong-tuong-nho-10-anh-hung-liet-si-khoi-nghia-hon-khoai-308606"
     },
     {
       "id": "308599",
@@ -1191,16 +1201,6 @@
       "cat": "van-hoa-xa-hoi",
       "catName": "Văn hóa – Xã hội",
       "url": "https://camau.gov.vn/van-hoa-xa-hoi/ra-soat-phuong-an-ghi-danh-liet-si-tai-den-tuong-niem-308214"
-    },
-    {
-      "id": "308210",
-      "title": "Triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Trách nhiệm bồi thường của Nhà nước trên địa bàn tỉnh",
-      "summary": "Ngày 25/11, UBND tỉnh đã ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Trách nhiệm bồi thường của Nhà nước trên địa bàn tỉnh. Qua đó, nâng cao hiệu quả thi hành pháp luật và tăng cường khả năng tiếp cận, thực hiện quyền yêu cầu bồi thường của cá nhân, tổ chức.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/11/93_wm.639313071690769123.jpg",
-      "date": "2026-11-26T16:28",
-      "cat": "chinh-sach-phap-luat",
-      "catName": "Chính sách – Pháp luật",
-      "url": "https://camau.gov.vn/chinh-sach-phap-luat/trien-khai-thi-hanh-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-trach-nhiem-boi-thuong-cua-nha-nuo-308210"
     }
   ],
   "tourism": [
