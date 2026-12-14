@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:29:48.467Z",
+  "updatedAt": "2026-12-14T05:06:50.074Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -71,6 +71,16 @@
       "cat": "tin-tuc-su-kien",
       "catName": "Tin tức – Sự kiện",
       "url": "https://camau.gov.vn/tin-tuc-su-kien/dang-huong-tuong-nho-10-anh-hung-liet-si-khoi-nghia-hon-khoai-308606"
+    },
+    {
+      "id": "308633",
+      "title": "Phát triển nông nghiệp xanh, nâng cao thu nhập người dân nông thôn đến năm 2030",
+      "summary": "UBND tỉnh vừa ban hành Kế hoạch triển khai nhiệm vụ phát triển nông nghiệp, nông dân, nông thôn đến năm 2030, tầm nhìn đến năm 2045. Trọng tâm là phát triển sản xuất xanh, tuần hoàn, phát thải thấp, tổ chức liên kết theo chuỗi giá trị và nâng cao đời sống người dân nông thôn.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/nong nghiep.639328362542790982.png",
+      "date": "2026-12-12T09:12",
+      "cat": "kinh-te",
+      "catName": "Kinh tế",
+      "url": "https://camau.gov.vn/kinh-te/phat-trien-nong-nghiep-xanh-nang-cao-thu-nhap-nguoi-dan-nong-thon-den-nam-2030-308633"
     },
     {
       "id": "308599",
@@ -1191,16 +1201,6 @@
       "cat": "kinh-te",
       "catName": "Kinh tế",
       "url": "https://camau.gov.vn/kinh-te/ca-mau-se-tham-gia-quang-ba-san-pham-tai-dien-dan-mekong-connect-2026-308216"
-    },
-    {
-      "id": "308214",
-      "title": "Rà soát phương án ghi danh liệt sĩ tại Đền tưởng niệm",
-      "summary": "Chiều 26/11, Trưởng Ban Tuyên giáo Tỉnh ủy Hồ Trung Việt và Phó Chủ tịch UBND tỉnh Ngô Vũ Thăng chủ trì cuộc họp Ban Chỉ đạo xây dựng Đền tưởng niệm Anh hùng liệt sĩ và người có công tỉnh Cà Mau. Cuộc họp tập trung rà soát phương án ghi danh liệt sĩ, số hóa dữ liệu và các hạng mục kiến trúc, trưng b",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/11/DSC02378_wm.639313297303992338.jpg",
-      "date": "2026-11-26T22:45",
-      "cat": "van-hoa-xa-hoi",
-      "catName": "Văn hóa – Xã hội",
-      "url": "https://camau.gov.vn/van-hoa-xa-hoi/ra-soat-phuong-an-ghi-danh-liet-si-tai-den-tuong-niem-308214"
     }
   ],
   "tourism": [
