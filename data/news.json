@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:04:29.131Z",
+  "updatedAt": "2026-12-16T18:57:15.778Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -31,6 +31,16 @@
       "cat": "van-hoa-xa-hoi",
       "catName": "Văn hóa – Xã hội",
       "url": "https://camau.gov.vn/van-hoa-xa-hoi/festival-hoa-da-lat-lan-thu-xi-khai-mac-ngay-20-12-2026-308452"
+    },
+    {
+      "id": "308734",
+      "title": "Bí thư Tỉnh ủy Nguyễn Hồ Hải khảo sát mô hình nuôi cá chình tại phường Tân Thành",
+      "summary": "Sáng 16/12, Ủy viên Ban Chấp hành Trung ương Đảng, Bí thư Tỉnh ủy, Trưởng Đoàn đại biểu Quốc hội tỉnh Nguyễn Hồ Hải cùng đoàn công tác khảo sát mô hình nuôi cá chình tại phường Tân Thành. Qua khảo sát, đồng chí đề nghị đánh giá hiệu quả thực tế, hỗ trợ tháo gỡ khó khăn và nghiên cứu nhân rộng mô hìn",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/a11_wm.639330369912923946.jpg",
+      "date": "2026-12-16T16:58",
+      "cat": "tin-tuc-su-kien",
+      "catName": "Tin tức – Sự kiện",
+      "url": "https://camau.gov.vn/tin-tuc-su-kien/bi-thu-tinh-uy-nguyen-ho-hai-khao-sat-mo-hinh-nuoi-ca-chinh-tai-phuong-tan-thanh-308734"
     },
     {
       "id": "308731",
@@ -1191,16 +1201,6 @@
       "cat": "kinh-te",
       "catName": "Kinh tế",
       "url": "https://camau.gov.vn/kinh-te/cong-bo-chi-dan-dia-ly-ca-mau-cho-san-pham-ca-nau-308308"
-    },
-    {
-      "id": "308307",
-      "title": "Lê Ngọc Gia Hân đoạt giải Nhất Cuộc thi hùng biện tiếng Anh tỉnh năm 2026",
-      "summary": "Chiều 29/11, Cuộc thi hùng biện tiếng Anh tỉnh Cà Mau năm 2026 – “The Voice of Ca Mau 2026” diễn ra vòng chung kết. Kết quả, em Lê Ngọc Gia Hân, học sinh Trường THPT chuyên Phan Ngọc Hiển, đoạt giải Nhất sau các phần thi thể hiện khả năng thuyết trình, lập luận và phản biện bằng tiếng Anh.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/11/DSC02565_wm.639316430467093416.jpg",
-      "date": "2026-11-30T13:45",
-      "cat": "van-hoa-xa-hoi",
-      "catName": "Văn hóa – Xã hội",
-      "url": "https://camau.gov.vn/van-hoa-xa-hoi/le-ngoc-gia-han-doat-giai-nhat-cuoc-thi-hung-bien-tieng-anh-tinh-nam-2026-308307"
     }
   ],
   "tourism": [
