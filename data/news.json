@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:19:44.628Z",
+  "updatedAt": "2026-12-17T19:45:49.105Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -33,6 +33,26 @@
       "url": "https://camau.gov.vn/van-hoa-xa-hoi/festival-hoa-da-lat-lan-thu-xi-khai-mac-ngay-20-12-2026-308452"
     },
     {
+      "id": "308766",
+      "title": "Cà Mau giao chỉ tiêu phát triển kinh tế - xã hội năm 2027",
+      "summary": "UBND tỉnh Cà Mau ban hành quyết định giao chỉ tiêu kế hoạch phát triển kinh tế - xã hội năm 2027 để triển khai Nghị quyết số 51/NQ-HĐND ngày 09/12/2026 của HĐND tỉnh. Các sở, ban, ngành có trách nhiệm tổ chức thực hiện chỉ tiêu được giao, theo dõi tiến độ và đề xuất giải pháp để hoàn thành kế hoạch.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/37_wm.639331230245769022.jpg",
+      "date": "2026-12-17T16:52",
+      "cat": "y-kien-chi-dao-dieu-hanh",
+      "catName": "",
+      "url": "https://camau.gov.vn/y-kien-chi-dao-dieu-hanh/ca-mau-giao-chi-tieu-phat-trien-kinh-te-xa-hoi-nam-2027-308766"
+    },
+    {
+      "id": "308761",
+      "title": "Hội nghị toàn quốc tổng kết công tác tư pháp năm 2026, triển khai nhiệm vụ năm 2027",
+      "summary": "Sáng 17/12, Bộ Tư pháp tổ chức hội nghị trực tuyến toàn quốc tổng kết công tác tư pháp năm 2026 và triển khai nhiệm vụ năm 2027. Dự và chỉ đạo hội nghị, Thủ tướng Chính phủ Lê Minh Hưng yêu cầu các bộ, ngành, địa phương đề cao trách nhiệm người đứng đầu, tăng cường phối hợp và bảo đảm nguồn lực cho ",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/181_wm.639331204958278332.jpg",
+      "date": "2026-12-17T16:09",
+      "cat": "tin-tuc-su-kien",
+      "catName": "Tin tức – Sự kiện",
+      "url": "https://camau.gov.vn/tin-tuc-su-kien/hoi-nghi-toan-quoc-tong-ket-cong-tac-tu-phap-nam-2026-trien-khai-nhiem-vu-nam-2027-308761"
+    },
+    {
       "id": "308752",
       "title": "Hội thảo khoa học về giải pháp vận hành chính quyền địa phương hai cấp tại Cà Mau",
       "summary": "Sáng 17/12, Ủy ban MTTQ Việt Nam tỉnh, Liên hiệp các Hội Khoa học và Kỹ thuật tỉnh, Sở Nội vụ và Sở Tư pháp phối hợp tổ chức hội thảo khoa học về vận hành chính quyền địa phương hai cấp. Các đại biểu tập trung thảo luận về phân định thẩm quyền, phối hợp giữa các cấp và giải quyết thủ tục hành chính.",
@@ -61,6 +81,16 @@
       "cat": "kinh-te",
       "catName": "Kinh tế",
       "url": "https://camau.gov.vn/kinh-te/ca-mau-kien-nghi-xay-dung-chuong-trinh-khoa-hoc-va-cong-nghe-trong-diem-cho-nganh-tom-308747"
+    },
+    {
+      "id": "308742",
+      "title": "Bí thư Tỉnh ủy Nguyễn Hồ Hải khảo sát mô hình nuôi cá và đường nông thôn tại Định Thành",
+      "summary": "Chiều 16/12, đoàn công tác do Ủy viên Ban Chấp hành Trung ương Đảng, Bí thư Tỉnh ủy, Trưởng Đoàn đại biểu Quốc hội tỉnh Nguyễn Hồ Hải làm trưởng đoàn đến khảo sát tại xã Định Thành. Tại ấp Chòi Mòi, đoàn tìm hiểu mô hình nuôi cá nâu thương phẩm và khảo sát tuyến đường vừa hoàn thành với sự đóng góp ",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC08514_wm.639331011839064225.jpg",
+      "date": "2026-12-17T10:49",
+      "cat": "tin-tuc-su-kien",
+      "catName": "Tin tức – Sự kiện",
+      "url": "https://camau.gov.vn/tin-tuc-su-kien/bi-thu-tinh-uy-nguyen-ho-hai-khao-sat-mo-hinh-nuoi-ca-va-duong-nong-thon-tai-dinh-thanh-308742"
     },
     {
       "id": "308741",
@@ -1171,36 +1201,6 @@
       "cat": "chinh-sach-phap-luat",
       "catName": "Chính sách – Pháp luật",
       "url": "https://camau.gov.vn/chinh-sach-phap-luat/tang-cuong-kiem-tra-an-toan-phong-chay-chua-chay-tai-co-so-kinh-doanh-dich-vu-308370"
-    },
-    {
-      "id": "308368",
-      "title": "Thẩm tra dự thảo nghị quyết về đầu tư tuyến kết nối Cà Mau - Bạc Liêu",
-      "summary": "Chiều 01/12, Ban Kinh tế - Ngân sách HĐND tỉnh phối hợp với các ban của HĐND tỉnh thẩm tra văn bản trình Kỳ họp thứ 8, HĐND tỉnh khóa XI. Các đại biểu góp ý dự thảo nghị quyết về chủ trương đầu tư tuyến kết nối trung tâm hành chính của hai tỉnh Cà Mau và Bạc Liêu trước đây.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/8_wm.639318026189086604.jpg",
-      "date": "2026-12-02T10:04",
-      "cat": "kinh-te",
-      "catName": "Kinh tế",
-      "url": "https://camau.gov.vn/kinh-te/tham-tra-du-thao-nghi-quyet-ve-dau-tu-tuyen-ket-noi-ca-mau-bac-lieu-308368"
-    },
-    {
-      "id": "308367",
-      "title": "Trao đổi hợp tác phát triển ngành tôm bền vững với CBI - Hà Lan",
-      "summary": "Ngày 01/12, Phó Chủ tịch UBND tỉnh Lê Văn Sử tiếp và làm việc với đoàn công tác Trung tâm Xúc tiến Nhập khẩu từ các nước đang phát triển (CBI) của Hà Lan. Hai bên trao đổi về phát triển nuôi tôm bền vững, nâng cao giá trị sản phẩm và khả năng tiếp cận thị trường Hà Lan, châu Âu.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/106_wm.639318007284693600.jpg",
-      "date": "2026-12-02T09:33",
-      "cat": "kinh-te",
-      "catName": "Kinh tế",
-      "url": "https://camau.gov.vn/kinh-te/trao-doi-hop-tac-phat-trien-nganh-tom-ben-vung-voi-cbi-ha-lan-308367"
-    },
-    {
-      "id": "308262",
-      "title": "Cà Mau sẽ tham dự Diễn đàn Mekong Connect 2026, dự kiến diễn ra ngày 02/12/2026 tại tỉnh Vĩnh Long. Các hoạt động tập trung quảng bá sản phẩm, giới thiệu tiềm năng địa phương và kết nối doanh nghiệp, mở rộng hợp tác thương mại, đầu tư, phát triển chuỗi giá trị.",
-      "summary": "Cà Mau sẽ tham dự Diễn đàn Mekong Connect 2026, dự kiến diễn ra ngày 02/12/2026 tại tỉnh Vĩnh Long. Các hoạt động tập trung quảng bá sản phẩm, giới thiệu tiềm năng địa phương và kết nối doanh nghiệp, mở rộng hợp tác thương mại, đầu tư, phát triển chuỗi giá trị.",
-      "image": "http://camau.gov.vn/",
-      "date": "2026-12-02T00:00",
-      "cat": "tin-van",
-      "catName": "",
-      "url": "https://camau.gov.vn/tin-van/ca-mau-se-tham-du-dien-dan-mekong-connect-2026-du-kien-dien-ra-ngay-02-12-2026-tai-tinh-vinh-lon-308262"
     }
   ],
   "tourism": [
