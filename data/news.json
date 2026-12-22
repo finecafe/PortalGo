@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:58:47.879Z",
+  "updatedAt": "2026-12-22T01:27:09.722Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -51,6 +51,16 @@
       "cat": "tin-tuc-su-kien",
       "catName": "Tin tức – Sự kiện",
       "url": "https://camau.gov.vn/tin-tuc-su-kien/ky-ket-chuong-trinh-ket-nghia-do-dau-voi-13-don-vi-bien-phong-308888"
+    },
+    {
+      "id": "308887",
+      "title": "Ra mắt Câu lạc bộ Sinh viên và Chuyển đổi số",
+      "summary": "Chiều 21/12, Hội Sinh viên Việt Nam tỉnh Cà Mau tổ chức lễ ra mắt Câu lạc bộ Sinh viên và Chuyển đổi số. Câu lạc bộ tạo môi trường để sinh viên các trường giao lưu, nghiên cứu và ứng dụng công nghệ vào thực tiễn, đồng thời phát huy vai trò của sinh viên trong hỗ trợ người dân tiếp cận các tiện ích s",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC04385_wm.639334683485364943.jpg",
+      "date": "2026-12-21T16:47",
+      "cat": "trang-chuyen-doi-so",
+      "catName": "",
+      "url": "https://camau.gov.vn/trang-chuyen-doi-so/ra-mat-cau-lac-bo-sinh-vien-va-chuyen-doi-so-308887"
     },
     {
       "id": "308886",
@@ -1191,16 +1201,6 @@
       "cat": "tin-van",
       "catName": "",
       "url": "https://camau.gov.vn/tin-van/nghi-dinh-so-412-2026-nd-cp-cua-chinh-phu-quy-dinh-ve-xu-phat-vi-pham-hanh-chinh-trong-linh-vuc--308474"
-    },
-    {
-      "id": "308472",
-      "title": "UBND tỉnh vừa báo cáo trả lời ý kiến, kiến nghị của cử tri trước Kỳ họp thứ 8, HĐND tỉnh khóa XI, nhiệm kỳ 2026 - 2031.",
-      "summary": "UBND tỉnh vừa báo cáo trả lời ý kiến, kiến nghị của cử tri trước Kỳ họp thứ 8, HĐND tỉnh khóa XI, nhiệm kỳ 2026 - 2031.",
-      "image": "http://camau.gov.vn/",
-      "date": "2026-12-07T14:54",
-      "cat": "tin-van",
-      "catName": "",
-      "url": "https://camau.gov.vn/tin-van/ubnd-tinh-vua-bao-cao-tra-loi-y-kien-kien-nghi-cua-cu-tri-truoc-ky-hop-thu-8-hdnd-tinh-khoa-xi-n-308472"
     }
   ],
   "tourism": [
