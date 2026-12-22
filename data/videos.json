@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:24:55.145Z",
+  "updatedAt": "2026-12-22T16:47:35.447Z",
   "source": "https://camau.gov.vn/media",
   "categories": [
     {
@@ -49,6 +49,24 @@
     }
   ],
   "videos": [
+    {
+      "id": "mrxnFldUWDQ",
+      "title": "Tăng cường liên kết các khâu trong chuỗi giá trị tôm - rừng",
+      "date": "2026-12-22",
+      "category": "moi-nhat"
+    },
+    {
+      "id": "vnW3d14Jjh0",
+      "title": "Chuẩn bị sơ kết thực hiện Nghị quyết số 71-NQ/TW và tổng kết công tác năm 2026 của ngành Giáo dục và Đào tạo",
+      "date": "2026-12-22",
+      "category": "moi-nhat"
+    },
+    {
+      "id": "18ba9uJNWLw",
+      "title": "Nâng cao chất lượng cán bộ cơ sở, hoàn thiện dữ liệu phục vụ công tác xây dựng Đảng",
+      "date": "2026-12-22",
+      "category": "moi-nhat"
+    },
     {
       "id": "wOD_5FL0T5w",
       "title": "Cà Mau tháo gỡ vướng mắc giải phóng mặt bằng, đẩy nhanh giải ngân vốn đầu tư công",
