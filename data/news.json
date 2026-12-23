@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:47:46.499Z",
+  "updatedAt": "2026-12-23T02:21:45.970Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -31,6 +31,16 @@
       "cat": "kinh-te",
       "catName": "Kinh tế",
       "url": "https://camau.gov.vn/kinh-te/dang-ky-nhu-cau-tiep-nhan-1-52-m-go-duoc-truoc-ngay-25-12-2026-308709"
+    },
+    {
+      "id": "308949",
+      "title": "Đổi mới hoạt động thanh tra, chú trọng phòng ngừa và cảnh báo sớm",
+      "summary": "Chiều 22/12, Thanh tra Chính phủ tổ chức hội nghị tổng kết công tác năm 2026, triển khai nhiệm vụ trọng tâm năm 2027 bằng hình thức trực tiếp kết hợp trực tuyến. Thủ tướng Chính phủ Lê Minh Hưng dự và phát biểu chỉ đạo hội nghị; cùng dự có Phó Thủ tướng Chính phủ Lê Tiến Châu.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC04415_wm.639336140012235588.jpg",
+      "date": "2026-12-23T09:15",
+      "cat": "tin-tuc-su-kien",
+      "catName": "Tin tức – Sự kiện",
+      "url": "https://camau.gov.vn/tin-tuc-su-kien/doi-moi-hoat-dong-thanh-tra-chu-trong-phong-ngua-va-canh-bao-som-308949"
     },
     {
       "id": "308939",
@@ -1191,16 +1201,6 @@
       "cat": "chinh-sach-phap-luat",
       "catName": "Chính sách – Pháp luật",
       "url": "https://camau.gov.vn/chinh-sach-phap-luat/phat-dong-cuoc-thi-truc-tuyen-tim-hieu-phap-luat-ve-giao-duc-nghe-nghiep-nam-2026-308527"
-    },
-    {
-      "id": "308494",
-      "title": "Bảo đảm nguồn khí, duy trì sản xuất ổn định tại Cụm công nghiệp Khí - Điện - Đạm",
-      "summary": "Chiều 07/12, Phó Bí thư Tỉnh ủy, Chủ tịch UBND tỉnh Lữ Quang Ngời dẫn đầu đoàn công tác kiểm tra tình hình sản xuất, kinh doanh tại Cụm công nghiệp Khí - Điện - Đạm, xã Khánh An. Chủ tịch UBND tỉnh đề nghị các đơn vị duy trì vận hành an toàn, ổn định, phối hợp bảo đảm nguồn khí cho sản xuất điện và ",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC01225_wm.639323173389262026.jpg",
-      "date": "2026-12-08T09:05",
-      "cat": "kinh-te",
-      "catName": "Kinh tế",
-      "url": "https://camau.gov.vn/kinh-te/bao-dam-nguon-khi-duy-tri-san-xuat-on-dinh-tai-cum-cong-nghiep-khi-dien-dam-308494"
     }
   ],
   "tourism": [
