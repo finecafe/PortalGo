@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:21:45.970Z",
+  "updatedAt": "2026-12-23T10:00:54.077Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -11,6 +11,16 @@
       "cat": "van-hoa-xa-hoi",
       "catName": "Văn hóa – Xã hội",
       "url": "https://camau.gov.vn/van-hoa-xa-hoi/keo-dai-chien-dich-dao-tao-ky-nang-lai-xe-an-toan-den-het-ngay-30-6-2027-308932"
+    },
+    {
+      "id": "308978",
+      "title": "Theo thông báo của Chủ tịch UBND tỉnh, cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động thuộc các cơ quan, tổ chức nghỉ Tết Dương lịch từ ngày 01/01 đến hết ngày 03/01/2027; treo cờ Tổ quốc trong ngày 01/01/2027.",
+      "summary": "Theo thông báo của Chủ tịch UBND tỉnh, cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động thuộc các cơ quan, tổ chức nghỉ Tết Dương lịch từ ngày 01/01 đến hết ngày 03/01/2027; treo cờ Tổ quốc trong ngày 01/01/2027.",
+      "image": "http://camau.gov.vn/",
+      "date": "2027-01-03T00:00",
+      "cat": "tin-van",
+      "catName": "",
+      "url": "https://camau.gov.vn/tin-van/theo-thong-bao-cua-chu-tich-ubnd-tinh-can-bo-cong-chuc-vien-chuc-luc-luong-vu-trang-va-nguoi-lao-308978"
     },
     {
       "id": "308389",
@@ -33,6 +43,176 @@
       "url": "https://camau.gov.vn/kinh-te/dang-ky-nhu-cau-tiep-nhan-1-52-m-go-duoc-truoc-ngay-25-12-2026-308709"
     },
     {
+      "id": "308982",
+      "title": "Chủ tịch UBND tỉnh chỉ đạo tăng cường tuyên truyền, vận động Nhân dân tự nguyện giao nộp vũ khí, vật liệu nổ, công cụ hỗ trợ và pháo.",
+      "summary": "Chủ tịch UBND tỉnh chỉ đạo tăng cường tuyên truyền, vận động Nhân dân tự nguyện giao nộp vũ khí, vật liệu nổ, công cụ hỗ trợ và pháo.",
+      "image": "http://camau.gov.vn/",
+      "date": "2026-12-23T15:54",
+      "cat": "tin-van",
+      "catName": "",
+      "url": "https://camau.gov.vn/tin-van/chu-tich-ubnd-tinh-chi-dao-tang-cuong-tuyen-truyen-van-dong-nhan-dan-tu-nguyen-giao-nop-vu-khi-v-308982"
+    },
+    {
+      "id": "308980",
+      "title": "UBND tỉnh ban hành Kế hoạch triển khai các quy định về xác định tình trạng nghiện ma túy trên địa bàn tỉnh.",
+      "summary": "UBND tỉnh ban hành Kế hoạch triển khai các quy định về xác định tình trạng nghiện ma túy trên địa bàn tỉnh.",
+      "image": "http://camau.gov.vn/",
+      "date": "2026-12-23T15:54",
+      "cat": "tin-van",
+      "catName": "",
+      "url": "https://camau.gov.vn/tin-van/ubnd-tinh-ban-hanh-ke-hoach-trien-khai-cac-quy-dinh-ve-xac-dinh-tinh-trang-nghien-ma-tuy-tren-di-308980"
+    },
+    {
+      "id": "308979",
+      "title": "Hạt Kiểm lâm Năm Căn thông báo giao, điều chuyển 1,52 m³ gỗ đước đã được xác lập quyền sở hữu toàn dân cho cơ quan, đơn vị có nhu cầu sử dụng.",
+      "summary": "Hạt Kiểm lâm Năm Căn thông báo giao, điều chuyển 1,52 m³ gỗ đước đã được xác lập quyền sở hữu toàn dân cho cơ quan, đơn vị có nhu cầu sử dụng.",
+      "image": "http://camau.gov.vn/",
+      "date": "2026-12-23T15:54",
+      "cat": "tin-van",
+      "catName": "",
+      "url": "https://camau.gov.vn/tin-van/hat-kiem-lam-nam-can-thong-bao-giao-dieu-chuyen-1-52-m-go-duoc-da-duoc-xac-lap-quyen-so-huu-toan-308979"
+    },
+    {
+      "id": "308977",
+      "title": "UBND tỉnh ban hành Kế hoạch triển khai phát triển công nghiệp vật liệu trên địa bàn tỉnh.",
+      "summary": "UBND tỉnh ban hành Kế hoạch triển khai phát triển công nghiệp vật liệu trên địa bàn tỉnh.",
+      "image": "http://camau.gov.vn/",
+      "date": "2026-12-23T15:53",
+      "cat": "tin-van",
+      "catName": "",
+      "url": "https://camau.gov.vn/tin-van/ubnd-tinh-ban-hanh-ke-hoach-trien-khai-phat-trien-cong-nghiep-vat-lieu-tren-dia-ban-tinh-308977"
+    },
+    {
+      "id": "308976",
+      "title": "HĐND tỉnh ban hành Nghị quyết quy định một số nội dung và mức chi hoạt động của Đảng ủy xã, phường.",
+      "summary": "HĐND tỉnh ban hành Nghị quyết quy định một số nội dung và mức chi hoạt động của Đảng ủy xã, phường.",
+      "image": "http://camau.gov.vn/",
+      "date": "2026-12-23T15:53",
+      "cat": "tin-van",
+      "catName": "",
+      "url": "https://camau.gov.vn/tin-van/hdnd-tinh-ban-hanh-nghi-quyet-quy-dinh-mot-so-noi-dung-va-muc-chi-hoat-dong-cua-dang-uy-xa-phuon-308976"
+    },
+    {
+      "id": "308975",
+      "title": "Chương trình phát triển thanh niên tỉnh Cà Mau giai đoạn 2026 - 2030 được triển khai theo kế hoạch do Chủ tịch UBND tỉnh ban hành.",
+      "summary": "Chương trình phát triển thanh niên tỉnh Cà Mau giai đoạn 2026 - 2030 được triển khai theo kế hoạch do Chủ tịch UBND tỉnh ban hành.",
+      "image": "http://camau.gov.vn/",
+      "date": "2026-12-23T15:52",
+      "cat": "tin-van",
+      "catName": "",
+      "url": "https://camau.gov.vn/tin-van/chuong-trinh-phat-trien-thanh-nien-tinh-ca-mau-giai-doan-2026-2030-duoc-trien-khai-theo-ke-hoach-308975"
+    },
+    {
+      "id": "308974",
+      "title": "Chủ tịch UBND tỉnh ban hành Kế hoạch thực hiện Chương trình hành động quốc gia về sản xuất và tiêu dùng bền vững giai đoạn 2021 - 2030 trên địa bàn tỉnh.",
+      "summary": "Chủ tịch UBND tỉnh ban hành Kế hoạch thực hiện Chương trình hành động quốc gia về sản xuất và tiêu dùng bền vững giai đoạn 2021 - 2030 trên địa bàn tỉnh.",
+      "image": "http://camau.gov.vn/",
+      "date": "2026-12-23T15:52",
+      "cat": "tin-van",
+      "catName": "",
+      "url": "https://camau.gov.vn/tin-van/chu-tich-ubnd-tinh-ban-hanh-ke-hoach-thuc-hien-chuong-trinh-hanh-dong-quoc-gia-ve-san-xuat-va-ti-308974"
+    },
+    {
+      "id": "308973",
+      "title": "HĐND tỉnh chấp thuận danh mục 10 dự án cần thu hồi đất trong năm 2027, với tổng diện tích 227,27 ha.",
+      "summary": "HĐND tỉnh chấp thuận danh mục 10 dự án cần thu hồi đất trong năm 2027, với tổng diện tích 227,27 ha.",
+      "image": "http://camau.gov.vn/",
+      "date": "2026-12-23T15:51",
+      "cat": "tin-van",
+      "catName": "",
+      "url": "https://camau.gov.vn/tin-van/hdnd-tinh-chap-thuan-danh-muc-10-du-an-can-thu-hoi-dat-trong-nam-2027-voi-tong-dien-tich-227-27--308973"
+    },
+    {
+      "id": "308972",
+      "title": "Ban Quản lý dự án khu vực U Minh thông báo cho thuê 8 cơ sở nhà, đất tại xã Nguyễn Phích theo phương thức chào giá cạnh tranh.",
+      "summary": "Ban Quản lý dự án khu vực U Minh thông báo cho thuê 8 cơ sở nhà, đất tại xã Nguyễn Phích theo phương thức chào giá cạnh tranh.",
+      "image": "http://camau.gov.vn/",
+      "date": "2026-12-23T15:51",
+      "cat": "tin-van",
+      "catName": "",
+      "url": "https://camau.gov.vn/tin-van/ban-quan-ly-du-an-khu-vuc-u-minh-thong-bao-cho-thue-8-co-so-nha-dat-tai-xa-nguyen-phich-theo-phu-308972"
+    },
+    {
+      "id": "308971",
+      "title": "Chủ tịch UBND tỉnh tiếp công dân định kỳ ít nhất một ngày mỗi tháng",
+      "summary": "Theo kế hoạch tiếp công dân năm 2027, Chủ tịch UBND tỉnh Cà Mau trực tiếp tiếp công dân định kỳ ít nhất một ngày mỗi tháng. Hoạt động tiếp công dân tập trung nắm bắt tâm tư, nguyện vọng và xem xét, chỉ đạo giải quyết các vụ việc khiếu nại, tố cáo, kiến nghị, phản ánh thuộc thẩm quyền.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/50_wm.639336374445949501.jpg",
+      "date": "2026-12-23T15:45",
+      "cat": "giao-tiep-cong-dan",
+      "catName": "",
+      "url": "https://camau.gov.vn/giao-tiep-cong-dan/chu-tich-ubnd-tinh-tiep-cong-dan-dinh-ky-it-nhat-mot-ngay-moi-thang-308971"
+    },
+    {
+      "id": "308968",
+      "title": "Nhân rộng mô hình “Bình dân học vụ số - Quốc hội số”",
+      "summary": "Sáng 23/12, Ủy ban Thường vụ Quốc hội và Đảng ủy Quốc hội tổ chức hội nghị trực tuyến toàn quốc nhân rộng mô hình “Bình dân học vụ số - Quốc hội số”. Tổng Bí thư, Chủ tịch nước Tô Lâm và Chủ tịch Quốc hội Trần Thanh Mẫn tham dự hội nghị.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/220_wm.639336363004865451.jpg",
+      "date": "2026-12-23T15:26",
+      "cat": "trang-chuyen-doi-so",
+      "catName": "",
+      "url": "https://camau.gov.vn/trang-chuyen-doi-so/nhan-rong-mo-hinh-binh-dan-hoc-vu-so-quoc-hoi-so-308968"
+    },
+    {
+      "id": "308967",
+      "title": "Tháo gỡ vướng mắc, đẩy nhanh tiến độ các dự án năng lượng trọng điểm",
+      "summary": "Sáng 23/12, Bí thư Tỉnh ủy Nguyễn Hồ Hải và Phó Bí thư Tỉnh ủy, Chủ tịch HĐND tỉnh Phạm Văn Thiều đồng chủ trì hội nghị đánh giá kết quả thực hiện Nghị quyết số 70 của Bộ Chính trị về bảo đảm an ninh năng lượng. Hội nghị tập trung rà soát tiến độ các dự án, xác định nhiệm vụ năm 2027.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC_7620_edited_wm.639336359928838074.jpg",
+      "date": "2026-12-23T15:22",
+      "cat": "kinh-te",
+      "catName": "Kinh tế",
+      "url": "https://camau.gov.vn/kinh-te/thao-go-vuong-mac-day-nhanh-tien-do-cac-du-an-nang-luong-trong-diem-308967"
+    },
+    {
+      "id": "308965",
+      "title": "Phó Bí thư Tỉnh ủy Huỳnh Quốc Việt dự họp mặt mừng Giáng sinh năm 2026",
+      "summary": "Sáng 23/12, đoàn công tác của Tỉnh ủy, HĐND, UBND, Ủy ban MTTQ Việt Nam tỉnh do Phó Bí thư Tỉnh ủy Huỳnh Quốc Việt làm trưởng đoàn dự họp mặt mừng lễ Chúa Giáng sinh năm 2026 tại Nhà xứ Họ đạo Quản Long, phường An Xuyên. Tham gia đoàn có Phó Chủ tịch UBND tỉnh Ngô Vũ Thăng.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/218_wm.639336342840173877.jpg",
+      "date": "2026-12-23T14:52",
+      "cat": "van-hoa-xa-hoi",
+      "catName": "Văn hóa – Xã hội",
+      "url": "https://camau.gov.vn/van-hoa-xa-hoi/pho-bi-thu-tinh-uy-huynh-quoc-viet-du-hop-mat-mung-giang-sinh-nam-2026-308965"
+    },
+    {
+      "id": "308966",
+      "title": "Học tập, thực hành theo Bác gắn với kết quả công việc và sự hài lòng của Nhân dân",
+      "summary": "Ban Tuyên giáo Tỉnh ủy Cà Mau ban hành hướng dẫn thực hiện Chỉ thị số 07-CT/TW của Bộ Chính trị trong năm 2027. Việc học tập, thực hành theo Bác phải được đánh giá bằng kết quả thực hiện nhiệm vụ, sản phẩm công việc và mức độ hài lòng của người dân, doanh nghiệp, tránh chung chung, hình thức.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/hoc tap.639336345354580850.jpg",
+      "date": "2026-12-23T14:30",
+      "cat": "thong-tin-su-kien-48610",
+      "catName": "",
+      "url": "https://camau.gov.vn/thong-tin-su-kien-48610/hoc-tap-thuc-hanh-theo-bac-gan-voi-ket-qua-cong-viec-va-su-hai-long-cua-nhan-dan-308966"
+    },
+    {
+      "id": "308961",
+      "title": "Cà Mau tổ chức nhiều hoạt động chào năm mới 2027",
+      "summary": "Ngày 22/12, UBND tỉnh đã ban hành Kế hoạch tổ chức các hoạt động “Chào năm mới - 2027”. Trong đó, điểm nhấn là chương trình nghệ thuật và bắn pháo hoa đón năm mới dự kiến tổ chức tại Quảng trường Phan Ngọc Hiển (phường An Xuyên) và Quảng trường Hùng Vương (phường Bạc Liêu) vào lúc 19 giờ 30 phút ngà",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/216_wm.639336307658816915.jpg",
+      "date": "2026-12-23T13:54",
+      "cat": "van-hoa-xa-hoi",
+      "catName": "Văn hóa – Xã hội",
+      "url": "https://camau.gov.vn/van-hoa-xa-hoi/ca-mau-to-chuc-nhieu-hoat-dong-chao-nam-moi-2027-308961"
+    },
+    {
+      "id": "308958",
+      "title": "Bí thư Tỉnh ủy Nguyễn Hồ Hải khảo sát các mô hình chăn nuôi tại phường Hòa Thành",
+      "summary": "Chiều 22/12, Ủy viên Ban Chấp hành Trung ương Đảng, Bí thư Tỉnh ủy, Trưởng đoàn đại biểu Quốc hội tỉnh Nguyễn Hồ Hải khảo sát mô hình nuôi hươu lấy nhung và nuôi chồn hương tại phường Hòa Thành. Đồng chí đề nghị đánh giá kỹ hiệu quả kinh tế, nhu cầu thị trường, tránh phát triển tự phát.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/1797942085394_1581592688898171570_9221711334340690106_7d82c8a8513e84bd55019ec83e63a453_wm.639336182397280670.jpg",
+      "date": "2026-12-23T10:25",
+      "cat": "hoat-dong-lanh-dao-tinh",
+      "catName": "",
+      "url": "https://camau.gov.vn/hoat-dong-lanh-dao-tinh/bi-thu-tinh-uy-nguyen-ho-hai-khao-sat-cac-mo-hinh-chan-nuoi-tai-phuong-hoa-thanh-308958"
+    },
+    {
+      "id": "308952",
+      "title": "Chủ động quy hoạch, bảo đảm an ninh nguồn nước lâu dài",
+      "summary": "Chiều 22/12, Bí thư Tỉnh ủy Nguyễn Hồ Hải chủ trì cuộc họp nghe báo cáo tiến độ thực hiện Kết luận số 36-KL/TW về bảo đảm an ninh nguồn nước và an toàn đập, hồ chứa nước. Đồng chí yêu cầu quy hoạch hệ thống cấp nước đi trước một bước, đáp ứng nhu cầu sinh hoạt, sản xuất và phát triển của tỉnh.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/213_wm.639336152229365760.jpg",
+      "date": "2026-12-23T09:35",
+      "cat": "kinh-te",
+      "catName": "Kinh tế",
+      "url": "https://camau.gov.vn/kinh-te/chu-dong-quy-hoach-bao-dam-an-ninh-nguon-nuoc-lau-dai-308952"
+    },
+    {
       "id": "308949",
       "title": "Đổi mới hoạt động thanh tra, chú trọng phòng ngừa và cảnh báo sớm",
       "summary": "Chiều 22/12, Thanh tra Chính phủ tổ chức hội nghị tổng kết công tác năm 2026, triển khai nhiệm vụ trọng tâm năm 2027 bằng hình thức trực tiếp kết hợp trực tuyến. Thủ tướng Chính phủ Lê Minh Hưng dự và phát biểu chỉ đạo hội nghị; cùng dự có Phó Thủ tướng Chính phủ Lê Tiến Châu.",
@@ -41,6 +221,16 @@
       "cat": "tin-tuc-su-kien",
       "catName": "Tin tức – Sự kiện",
       "url": "https://camau.gov.vn/tin-tuc-su-kien/doi-moi-hoat-dong-thanh-tra-chu-trong-phong-ngua-va-canh-bao-som-308949"
+    },
+    {
+      "id": "308963",
+      "title": "Phát triển kinh tế bạc gắn với chăm sóc, phát huy vai trò người cao tuổi",
+      "summary": "Chủ tịch UBND tỉnh Cà Mau yêu cầu các sở, ngành, địa phương lồng ghép nhiệm vụ phát triển hệ sinh thái kinh tế bạc vào kế hoạch năm 2027 và những năm tiếp theo. Trọng tâm là phát triển dịch vụ chăm sóc, tạo việc làm phù hợp và hỗ trợ người cao tuổi tham gia các hoạt động kinh tế, xã hội.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/nguoi cao tuoi.639336337561891617.jpg",
+      "date": "2026-12-23T09:00",
+      "cat": "kinh-te",
+      "catName": "Kinh tế",
+      "url": "https://camau.gov.vn/kinh-te/phat-trien-kinh-te-bac-gan-voi-cham-soc-phat-huy-vai-tro-nguoi-cao-tuoi-308963"
     },
     {
       "id": "308939",
@@ -101,6 +291,16 @@
       "cat": "van-hoa-xa-hoi",
       "catName": "Văn hóa – Xã hội",
       "url": "https://camau.gov.vn/van-hoa-xa-hoi/chuan-bi-so-ket-thuc-hien-nghi-quyet-so-71-nq-tw-va-tong-ket-cong-tac-giao-duc-nam-2026-308923"
+    },
+    {
+      "id": "308964",
+      "title": "Chăm lo, tôn vinh và phát huy vai trò những người có nhiều cống hiến",
+      "summary": "Ban Tuyên giáo Tỉnh ủy ban hành hướng dẫn tuyên truyền Kết luận của Ban Bí thư về chính sách đối với nhân sĩ, trí thức, văn nghệ sĩ, nghệ nhân có nhiều cống hiến. Trọng tâm là làm rõ đối tượng, điều kiện hỗ trợ, chăm sóc sức khỏe và việc tạo điều kiện để đội ngũ này tiếp tục đóng góp.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/cong hien.639336341517844140.jpg",
+      "date": "2026-12-22T14:50",
+      "cat": "van-hoa-xa-hoi",
+      "catName": "Văn hóa – Xã hội",
+      "url": "https://camau.gov.vn/van-hoa-xa-hoi/cham-lo-ton-vinh-va-phat-huy-vai-tro-nhung-nguoi-co-nhieu-cong-hien-308964"
     },
     {
       "id": "308907",
@@ -1001,206 +1201,6 @@
       "cat": "kinh-te",
       "catName": "Kinh tế",
       "url": "https://camau.gov.vn/kinh-te/phat-trien-nong-nghiep-xanh-nang-cao-thu-nhap-nguoi-dan-nong-thon-den-nam-2030-308633"
-    },
-    {
-      "id": "308599",
-      "title": "Cà Mau và Đại học Kinh tế Thành phố Hồ Chí Minh triển khai hợp tác năm 2027",
-      "summary": "Chiều 11/12, tại Thành phố Hồ Chí Minh, UBND tỉnh Cà Mau phối hợp với Đại học Kinh tế Thành phố Hồ Chí Minh tổ chức hội nghị sơ kết hợp tác năm 2026, triển khai kế hoạch năm 2027. Hai bên tiếp tục tập trung đào tạo nhân lực, nghiên cứu khoa học, chuyển giao tri thức và tư vấn chính sách.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/12 21_wm.639326617586795697.jpg",
-      "date": "2026-12-12T08:45",
-      "cat": "tin-tuc-su-kien",
-      "catName": "Tin tức – Sự kiện",
-      "url": "https://camau.gov.vn/tin-tuc-su-kien/ca-mau-va-dai-hoc-kinh-te-thanh-pho-ho-chi-minh-trien-khai-hop-tac-nam-2027-308599"
-    },
-    {
-      "id": "308598",
-      "title": "Nâng cao chất lượng cải cách thủ tục hành chính và chuyển đổi số",
-      "summary": "Chiều 11/12, Ban Thường vụ Tỉnh ủy tổ chức hội nghị chuyên đề về giải pháp nâng cao chất lượng cải cách thủ tục hành chính và chuyển đổi số trên địa bàn tỉnh. Hội nghị tập trung thảo luận việc cắt giảm thủ tục, khai thác dữ liệu và đổi mới phương thức phục vụ người dân, doanh nghiệp.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/12 11_wm.639326608739872105.jpg",
-      "date": "2026-12-12T08:31",
-      "cat": "chinh-sach-phap-luat",
-      "catName": "Chính sách – Pháp luật",
-      "url": "https://camau.gov.vn/chinh-sach-phap-luat/nang-cao-chat-luong-cai-cach-thu-tuc-hanh-chinh-va-chuyen-doi-so-308598"
-    },
-    {
-      "id": "308592",
-      "title": "Cho thuê 49 Cơ sở nhà, đất do Trung tâm Phát triển quỹ đất tỉnh quản lý, khai thác",
-      "summary": "Ngày 11/12, Trung tâm Phát triển quỹ đất tỉnh đã có thông báo cho thuê 49 cơ sở nhà, đất tại các phường An Xuyên, Tân Thành, Bạc Liêu, Vĩnh Trạch, Hiệp Thành, Giá Rai, Láng Tròn theo phương thức chào giá cạnh tranh và niên yết giá.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/145.639326006634085241.jpg",
-      "date": "2026-12-11T15:45",
-      "cat": "thong-bao-cua-cac-co-quan-khac",
-      "catName": "",
-      "url": "https://camau.gov.vn/thong-bao-cua-cac-co-quan-khac/cho-thue-49-co-so-nha-dat-do-trung-tam-phat-trien-quy-dat-tinh-quan-ly-khai-thac-308592"
-    },
-    {
-      "id": "308591",
-      "title": "Tổng kết công tác quân sự, quốc phòng địa phương năm 2026",
-      "summary": "Sáng 11/12, Bộ Chỉ huy Quân sự tỉnh tổ chức hội nghị tổng kết công tác quân sự, quốc phòng địa phương năm 2026, triển khai nhiệm vụ năm 2027. Phó Bí thư Tỉnh ủy, Chủ tịch UBND tỉnh Lữ Quang Ngời dự và phát biểu kết luận, yêu cầu nâng cao chất lượng huấn luyện, khả năng sẵn sàng chiến đấu. Tham dự hộ",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/1000067812_wm.639325993594354711.jpg",
-      "date": "2026-12-11T15:28",
-      "cat": "tin-tuc-su-kien",
-      "catName": "Tin tức – Sự kiện",
-      "url": "https://camau.gov.vn/tin-tuc-su-kien/tong-ket-cong-tac-quan-su-quoc-phong-dia-phuong-nam-2026-308591"
-    },
-    {
-      "id": "308573",
-      "title": "Phê duyệt đề án du lịch sinh thái trong rừng phòng hộ Đất Mũi đến năm 2030",
-      "summary": "Chủ tịch UBND tỉnh vừa phê duyệt Đề án Du lịch sinh thái, nghỉ dưỡng, giải trí đến năm 2030 của Ban Quản lý rừng phòng hộ Đất Mũi. Đề án định hướng phát triển 4 điểm và 3 tuyến du lịch sinh thái nội bộ, gắn khai thác du lịch với bảo tồn hệ sinh thái rừng ngập mặn.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/dulich.639325942574510859.png",
-      "date": "2026-12-11T13:58",
-      "cat": "van-hoa-xa-hoi",
-      "catName": "Văn hóa – Xã hội",
-      "url": "https://camau.gov.vn/van-hoa-xa-hoi/phe-duyet-de-an-du-lich-sinh-thai-trong-rung-phong-ho-dat-mui-den-nam-2030-308573"
-    },
-    {
-      "id": "308572",
-      "title": "Công khai danh mục 31 khu đất, thửa đất cho thuê ngắn hạn trên địa bàn tỉnh",
-      "summary": "Ngày 10/12, Trung tâm Phát triển quỹ đất tỉnh đã có thông báo công khai danh mục các khu đất, thửa đất cho thuê ngắn hạn trên địa bàn tỉnh.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/144.639325823832484313.jpg",
-      "date": "2026-12-11T10:40",
-      "cat": "thong-bao-cua-cac-co-quan-khac",
-      "catName": "",
-      "url": "https://camau.gov.vn/thong-bao-cua-cac-co-quan-khac/cong-khai-danh-muc-31-khu-dat-thua-dat-cho-thue-ngan-han-tren-dia-ban-tinh-308572"
-    },
-    {
-      "id": "308569",
-      "title": "Lãnh đạo tỉnh dâng hương tưởng nhớ Chủ tịch Hồ Chí Minh tại xã Châu Thới",
-      "summary": "Sáng 11/12, đoàn cán bộ Tỉnh ủy, HĐND, UBND, Ủy ban MTTQ Việt Nam tỉnh đến viếng, dâng hoa, dâng hương tại Đền thờ Chủ tịch Hồ Chí Minh, xã Châu Thới. Hoạt động nhân kỷ niệm 86 năm Ngày truyền thống cách mạng của Đảng bộ, quân và dân tỉnh Cà Mau và 80 năm Ngày Toàn quốc kháng chiến.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/143_wm.639325803690224821.jpg",
-      "date": "2026-12-11T10:07",
-      "cat": "ky-niem-nhung-ngay-le-lon",
-      "catName": "",
-      "url": "https://camau.gov.vn/ky-niem-nhung-ngay-le-lon/lanh-dao-tinh-dang-huong-tuong-nho-chu-tich-ho-chi-minh-tai-xa-chau-thoi-308569"
-    },
-    {
-      "id": "308566",
-      "title": "Đẩy nhanh giải ngân vốn đầu tư công các công trình, dự án trọng điểm",
-      "summary": "Chiều 10/12, Phó Bí thư Tỉnh ủy, Tổ trưởng Tổ giám sát số 3 Huỳnh Quốc Việt chủ trì cuộc họp rà soát tiến độ các công trình, dự án trọng điểm trên địa bàn tỉnh. Cuộc họp tập trung tháo gỡ vướng mắc về giải phóng mặt bằng, tái định cư và đẩy nhanh giải ngân vốn đầu tư công. Tham dự cuộc họp có Phó Ch",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC03024_wm.639325774957742915.jpg",
-      "date": "2026-12-11T09:22",
-      "cat": "kinh-te",
-      "catName": "Kinh tế",
-      "url": "https://camau.gov.vn/kinh-te/day-nhanh-giai-ngan-von-dau-tu-cong-cac-cong-trinh-du-an-trong-diem-308566"
-    },
-    {
-      "id": "308556",
-      "title": "Phó Chủ tịch UBND tỉnh Ngô Vũ Thăng thăm thân nhân Anh hùng liệt sĩ Phan Ngọc Hiển",
-      "summary": "Chiều 10/12, Phó Chủ tịch UBND tỉnh Ngô Vũ Thăng đến thăm, tặng quà thân nhân Anh hùng liệt sĩ Phan Ngọc Hiển tại phường An Bình, thành phố Cần Thơ. Đây là hoạt động tri ân nhân kỷ niệm 86 năm Ngày truyền thống cách mạng của Đảng bộ, quân và dân tỉnh Cà Mau (13/12/1940 - 13/12/2026).",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/1796888202115_2267275591313681462_2267275591313681462_00b31a2438bb14269d755d780e9e52e0_wm.639325157158397376.jpg",
-      "date": "2026-12-10T16:09",
-      "cat": "van-hoa-xa-hoi",
-      "catName": "Văn hóa – Xã hội",
-      "url": "https://camau.gov.vn/van-hoa-xa-hoi/pho-chu-tich-ubnd-tinh-ngo-vu-thang-tham-than-nhan-anh-hung-liet-si-phan-ngoc-hien-308556"
-    },
-    {
-      "id": "308554",
-      "title": "Bí thư Tỉnh ủy yêu cầu rà soát, trả lời kiến nghị công dân trong tháng 12/2026",
-      "summary": "Sáng 10/12, Ủy viên Ban Chấp hành Trung ương Đảng, Bí thư Tỉnh ủy, Trưởng Đoàn đại biểu Quốc hội tỉnh Nguyễn Hồ Hải chủ trì buổi tiếp công dân định kỳ. Bí thư Tỉnh ủy yêu cầu các cơ quan liên quan rà soát hồ sơ, tham mưu hướng xử lý và trả lời công dân trong tháng 12/2026, bảo đảm khách quan, đúng t",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/137_wm.639325126356739456.jpg",
-      "date": "2026-12-10T15:19",
-      "cat": "chinh-sach-phap-luat",
-      "catName": "Chính sách – Pháp luật",
-      "url": "https://camau.gov.vn/chinh-sach-phap-luat/bi-thu-tinh-uy-yeu-cau-ra-soat-tra-loi-kien-nghi-cong-dan-trong-thang-12-2026-308554"
-    },
-    {
-      "id": "308551",
-      "title": "Bế mạc Kỳ họp thứ 8, HĐND tỉnh khóa XI",
-      "summary": "Sáng 10/12, Kỳ họp thứ 8, HĐND tỉnh khóa XI, nhiệm kỳ 2026 - 2031 bế mạc sau gần hai ngày làm việc, hoàn thành toàn bộ nội dung, chương trình đề ra. Chủ tịch HĐND tỉnh Phạm Văn Thiều yêu cầu khẩn trương triển khai các nghị quyết vừa được thông qua, xác định rõ trách nhiệm, tiến độ và nguồn lực thực ",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/132_wm.639325122450291566.jpg",
-      "date": "2026-12-10T15:12",
-      "cat": "tin-tuc-su-kien",
-      "catName": "Tin tức – Sự kiện",
-      "url": "https://camau.gov.vn/tin-tuc-su-kien/be-mac-ky-hop-thu-8-hdnd-tinh-khoa-xi-308551"
-    },
-    {
-      "id": "308558",
-      "title": "Nhiều hoạt động kỷ niệm Khởi nghĩa Hòn Khoai và 66 năm kết nghĩa Cà Mau - Ninh Bình",
-      "summary": "UBND tỉnh ban hành kế hoạch tổ chức các hoạt động kỷ niệm 86 năm Khởi nghĩa Hòn Khoai và Ngày truyền thống cách mạng của Đảng bộ, quân và dân tỉnh Cà Mau. Đợt kỷ niệm kết hợp với 66 năm kết nghĩa Cà Mau - Ninh Bình, gắn giáo dục truyền thống với hoạt động tri ân, chăm lo đời sống Nhân dân.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/cmnb.639325162556366760.jpg",
-      "date": "2026-12-10T09:00",
-      "cat": "ky-niem-nhung-ngay-le-lon",
-      "catName": "",
-      "url": "https://camau.gov.vn/ky-niem-nhung-ngay-le-lon/nhieu-hoat-dong-ky-niem-khoi-nghia-hon-khoai-va-66-nam-ket-nghia-ca-mau-ninh-binh-308558"
-    },
-    {
-      "id": "308537",
-      "title": "Tháo gỡ vướng mắc về đất đai, quy hoạch để xây dựng, nâng cấp trạm y tế",
-      "summary": "Chiều 09/12, Phó Chủ tịch UBND tỉnh Nguyễn Minh Luân dẫn đầu đoàn công tác kiểm tra, khảo sát địa điểm dự kiến xây dựng, nâng cấp trạm y tế tại các xã Biển Bạch, Trí Phải, Thới Bình và Hồ Thị Kỷ. Qua khảo sát, Phó Chủ tịch UBND tỉnh đề nghị khẩn trương tháo gỡ vướng mắc về quy hoạch, mặt bằng và thủ",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/130_wm.639324898909464582.jpg",
-      "date": "2026-12-10T09:00",
-      "cat": "van-hoa-xa-hoi",
-      "catName": "Văn hóa – Xã hội",
-      "url": "https://camau.gov.vn/van-hoa-xa-hoi/thao-go-vuong-mac-ve-dat-dai-quy-hoach-de-xay-dung-nang-cap-tram-y-te-308537"
-    },
-    {
-      "id": "308560",
-      "title": "Tiếp nhận trên 13,3 tỷ đồng hỗ trợ chăm lo Tết cho người có hoàn cảnh khó khăn",
-      "summary": "Ban Thường trực Ủy ban MTTQ Việt Nam tỉnh vừa công khai kết quả tiếp nhận nguồn vận động hỗ trợ chăm lo Tết Nguyên đán Đinh Mùi năm 2027. Trong đợt vận động từ ngày 01/10 đến ngày 01/12/2026, tổng số tiền tiếp nhận đạt trên 13,3 tỷ đồng.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/19.639325735808461492.jpg",
-      "date": "2026-12-10T08:14",
-      "cat": "van-hoa-xa-hoi",
-      "catName": "Văn hóa – Xã hội",
-      "url": "https://camau.gov.vn/van-hoa-xa-hoi/tiep-nhan-tren-13-3-ty-dong-ho-tro-cham-lo-tet-cho-nguoi-co-hoan-canh-kho-khan-308560"
-    },
-    {
-      "id": "308536",
-      "title": "HĐND tỉnh thông qua 19 nghị quyết tại Kỳ họp thứ 8",
-      "summary": "Chiều 09/12, tiếp tục chương trình Kỳ họp thứ 8, HĐND tỉnh khóa XI, nhiệm kỳ 2026 - 2031, các đại biểu thảo luận và biểu quyết thông qua 19 nghị quyết. Các nghị quyết tập trung vào kế hoạch phát triển kinh tế - xã hội, phân bổ ngân sách năm 2027 và một số chính sách an sinh xã hội.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/127_wm.639324870952673450.jpg",
-      "date": "2026-12-10T08:13",
-      "cat": "tin-tuc-su-kien",
-      "catName": "Tin tức – Sự kiện",
-      "url": "https://camau.gov.vn/tin-tuc-su-kien/hdnd-tinh-thong-qua-19-nghi-quyet-tai-ky-hop-thu-8-308536"
-    },
-    {
-      "id": "308162",
-      "title": "Tháng hành động quốc gia phòng, chống HIV/AIDS năm 2026 diễn ra từ ngày 10/11 đến ngày 10/12/2026, với chủ đề “Huy động sức mạnh cộng đồng - Chung tay hành động vì mục tiêu chấm dứt dịch bệnh AIDS”.",
-      "summary": "Tháng hành động quốc gia phòng, chống HIV/AIDS năm 2026 diễn ra từ ngày 10/11 đến ngày 10/12/2026, với chủ đề “Huy động sức mạnh cộng đồng - Chung tay hành động vì mục tiêu chấm dứt dịch bệnh AIDS”.",
-      "image": "http://camau.gov.vn/",
-      "date": "2026-12-10T00:00",
-      "cat": "tin-van",
-      "catName": "",
-      "url": "https://camau.gov.vn/tin-van/thang-hanh-dong-quoc-gia-phong-chong-hiv-aids-nam-2026-dien-ra-tu-ngay-10-11-den-ngay-10-12-2026-308162"
-    },
-    {
-      "id": "308526",
-      "title": "Đẩy nhanh tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ",
-      "summary": "Sáng 09/12, Phó Thủ tướng Chính phủ Phạm Thị Thanh Trà chủ trì hội nghị tổng kết nhiệm vụ năm 2026, sơ kết giai đoạn 1 Chiến dịch 500 ngày đêm về tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ. Hội nghị tập trung đánh giá kết quả, tháo gỡ khó khăn và xác định nhiệm vụ trọng tâm năm 2027.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC02840_wm.639324222091162446.jpg",
-      "date": "2026-12-09T14:11",
-      "cat": "tin-tuc-su-kien",
-      "catName": "Tin tức – Sự kiện",
-      "url": "https://camau.gov.vn/tin-tuc-su-kien/day-nhanh-tim-kiem-quy-tap-va-xac-dinh-danh-tinh-hai-cot-liet-si-308526"
-    },
-    {
-      "id": "308525",
-      "title": "Khai mạc Kỳ họp thứ 8, HĐND tỉnh khóa XI",
-      "summary": "Sáng 09/12, HĐND tỉnh Cà Mau khóa XI, nhiệm kỳ 2026 - 2031 khai mạc Kỳ họp thứ 8. Kỳ họp tập trung đánh giá tình hình kinh tế - xã hội năm 2026, xác định nhiệm vụ năm 2027 và xem xét, quyết nghị các nội dung quan trọng thuộc thẩm quyền, phục vụ yêu cầu phát triển của tỉnh.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC07157_wm.639324213832719036.jpg",
-      "date": "2026-12-09T13:58",
-      "cat": "hoat-dong-lanh-dao-tinh",
-      "catName": "",
-      "url": "https://camau.gov.vn/hoat-dong-lanh-dao-tinh/khai-mac-ky-hop-thu-8-hdnd-tinh-khoa-xi-308525"
-    },
-    {
-      "id": "308517",
-      "title": "Kiểm điểm công tác năm 2026, xác định nhiệm vụ trọng tâm năm 2027",
-      "summary": "Chiều 08/12, Tỉnh ủy, UBND tỉnh tổ chức hội nghị kiểm điểm công tác lãnh đạo, chỉ đạo, điều hành phát triển kinh tế - xã hội và xây dựng hệ thống chính trị năm 2026. Hội nghị đánh giá kết quả, hạn chế và xác định nhiệm vụ, giải pháp trọng tâm năm 2027, yêu cầu triển khai ngay từ đầu năm.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC06966_wm.639324017142207181.jpg",
-      "date": "2026-12-09T08:30",
-      "cat": "tin-tuc-su-kien",
-      "catName": "Tin tức – Sự kiện",
-      "url": "https://camau.gov.vn/tin-tuc-su-kien/kiem-diem-cong-tac-nam-2026-xac-dinh-nhiem-vu-trong-tam-nam-2027-308517"
-    },
-    {
-      "id": "308527",
-      "title": "Phát động cuộc thi trực tuyến tìm hiểu pháp luật về giáo dục nghề nghiệp năm 2026",
-      "summary": "Ban Tổ chức Cuộc thi trực tuyến tìm hiểu chính sách, pháp luật về giáo dục nghề nghiệp năm 2026 vừa phát động cuộc thi trên địa bàn tỉnh Cà Mau. Cuộc thi nhằm nâng cao nhận thức, trách nhiệm trong thực hiện chính sách, pháp luật về giáo dục nghề nghiệp, góp phần phát triển hệ thống giáo dục nghề ngh",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/20.639324237975925469.jpg",
-      "date": "2026-12-09T08:00",
-      "cat": "chinh-sach-phap-luat",
-      "catName": "Chính sách – Pháp luật",
-      "url": "https://camau.gov.vn/chinh-sach-phap-luat/phat-dong-cuoc-thi-truc-tuyen-tim-hieu-phap-luat-ve-giao-duc-nghe-nghiep-nam-2026-308527"
     }
   ],
   "tourism": [
