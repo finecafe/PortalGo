@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:00:07.715Z",
+  "updatedAt": "2026-12-27T07:16:17.100Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -31,6 +31,26 @@
       "cat": "tin-van",
       "catName": "",
       "url": "https://camau.gov.vn/tin-van/den-het-ngay-31-12-2026-so-nong-nghiep-va-moi-truong-tiep-nhan-ho-so-dang-ky-thuc-hien-du-an-thi-308389"
+    },
+    {
+      "id": "309078",
+      "title": "Trao 300 phần quà Tết cho các gia đình có hoàn cảnh khó khăn",
+      "summary": "Chiều 26/12/2026, Tỉnh đoàn Cà Mau phối hợp với Công ty Cổ phần Cấp nước Bạc Liêu tổ chức Chương trình “Xuân tình nguyện - Mừng Xuân Đinh Mùi năm 2027”, trao 300 phần quà Tết cho các gia đình có hoàn cảnh khó khăn trên địa bàn các phường Bạc Liêu, Hiệp Thành và Vĩnh Trạch.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/1000069724_wm.639339664611194943.jpg",
+      "date": "2026-12-27T11:11",
+      "cat": "van-hoa-xa-hoi",
+      "catName": "Văn hóa – Xã hội",
+      "url": "https://camau.gov.vn/van-hoa-xa-hoi/trao-300-phan-qua-tet-cho-cac-gia-dinh-co-hoan-canh-kho-khan-309078"
+    },
+    {
+      "id": "309076",
+      "title": "Ra mắt Câu lạc bộ Giọt hồng sinh viên Đất Mũi",
+      "summary": "Ngày 26/12/2026, tại Trường Cao đẳng Y tế Cà Mau, Tỉnh đoàn tổ chức lễ ra mắt Câu lạc bộ Giọt hồng sinh viên Đất Mũi trực thuộc Hội Sinh viên Việt Nam tỉnh, kết hợp tổ chức hoạt động hiến máu tình nguyện. Đây là hoạt động thiết thực chào mừng kỷ niệm 77 năm Ngày truyền thống học sinh, sinh viên và H",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/1000069707_wm.639339659267963666.jpg",
+      "date": "2026-12-27T11:01",
+      "cat": "van-hoa-xa-hoi",
+      "catName": "Văn hóa – Xã hội",
+      "url": "https://camau.gov.vn/van-hoa-xa-hoi/ra-mat-cau-lac-bo-giot-hong-sinh-vien-dat-mui-309076"
     },
     {
       "id": "309073",
@@ -1181,26 +1201,6 @@
       "cat": "tin-tuc-su-kien",
       "catName": "Tin tức – Sự kiện",
       "url": "https://camau.gov.vn/tin-tuc-su-kien/phoi-hop-to-chuc-tiep-xuc-cu-tri-sau-ky-hop-cuoi-nam-2026-cua-hdnd-tinh-308717"
-    },
-    {
-      "id": "308708",
-      "title": "Chuẩn bị các hoạt động mừng Đảng, mừng Xuân Đinh Mùi năm 2027",
-      "summary": "Chiều 15/12, Phó Bí thư Tỉnh ủy, Chủ tịch UBND tỉnh Lữ Quang Ngời chủ trì cuộc họp về dự thảo kế hoạch tổ chức các hoạt động chào năm mới, mừng Đảng, mừng Xuân Đinh Mùi năm 2027. Các hoạt động được yêu cầu chuẩn bị thiết thực, sinh động, sử dụng kinh phí chặt chẽ, tiết kiệm, phục vụ Nhân dân vui Xuâ",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/165_wm.639330056207744999.jpg",
-      "date": "2026-12-16T08:15",
-      "cat": "van-hoa-xa-hoi",
-      "catName": "Văn hóa – Xã hội",
-      "url": "https://camau.gov.vn/van-hoa-xa-hoi/chuan-bi-cac-hoat-dong-mung-dang-mung-xuan-dinh-mui-nam-2027-308708"
-    },
-    {
-      "id": "308707",
-      "title": "Lịch nghỉ Tết Dương lịch và treo cờ Tổ quốc năm 2027",
-      "summary": "Chủ tịch UBND tỉnh thông báo thời gian nghỉ Tết Dương lịch năm 2027 đối với cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động thuộc các cơ quan, tổ chức. Thời gian nghỉ từ ngày 01/01 đến hết ngày 03/01/2027; thực hiện treo cờ Tổ quốc trong ngày 01/01/2027.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/27_wm.639330055002634838.jpg",
-      "date": "2026-12-16T08:14",
-      "cat": "tin-tuc-su-kien",
-      "catName": "Tin tức – Sự kiện",
-      "url": "https://camau.gov.vn/tin-tuc-su-kien/lich-nghi-tet-duong-lich-va-treo-co-to-quoc-nam-2027-308707"
     }
   ],
   "tourism": [
