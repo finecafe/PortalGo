@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:50:47.445Z",
+  "updatedAt": "2026-12-29T01:55:17.521Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -31,6 +31,16 @@
       "cat": "tin-van",
       "catName": "",
       "url": "https://camau.gov.vn/tin-van/den-het-ngay-31-12-2026-so-nong-nghiep-va-moi-truong-tiep-nhan-ho-so-dang-ky-thuc-hien-du-an-thi-308389"
+    },
+    {
+      "id": "309161",
+      "title": "Sở Văn hóa, Thể thao và Du lịch công bố các quyết định về công tác cán bộ",
+      "summary": "Ngày 28/12/2026, Sở Văn hóa, Thể thao và Du lịch tổ chức hội nghị công bố các quyết định về điều động, bổ nhiệm và phân công nhiệm vụ đối với lãnh đạo, quản lý các phòng, đơn vị trực thuộc Sở.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/59_wm.639341297146905985.jpg",
+      "date": "2026-12-29T08:29",
+      "cat": "tin-tuc-su-kien",
+      "catName": "Tin tức – Sự kiện",
+      "url": "https://camau.gov.vn/tin-tuc-su-kien/so-van-hoa-the-thao-va-du-lich-cong-bo-cac-quyet-dinh-ve-cong-tac-can-bo-309161"
     },
     {
       "id": "309160",
@@ -1191,16 +1201,6 @@
       "cat": "tin-tuc-su-kien",
       "catName": "Tin tức – Sự kiện",
       "url": "https://camau.gov.vn/tin-tuc-su-kien/bi-thu-tinh-uy-nguyen-ho-hai-khao-sat-mo-hinh-nuoi-ca-va-duong-nong-thon-tai-dinh-thanh-308742"
-    },
-    {
-      "id": "308741",
-      "title": "Phó Bí thư Tỉnh ủy Hồ Thanh Thủy khảo sát hạ tầng đô thị phường Bạc Liêu",
-      "summary": "Chiều 16/12, Phó Bí thư Tỉnh ủy, Chủ tịch Ủy ban MTTQ Việt Nam tỉnh Hồ Thanh Thủy cùng đoàn công tác khảo sát thực tế và làm việc với Đảng ủy phường Bạc Liêu. Đoàn tập trung nắm tình hình hạ tầng giao thông, thoát nước và vệ sinh môi trường tại những khu vực ảnh hưởng trực tiếp đến sinh hoạt của ngư",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/DSC01110_wm.639331003045524759.jpg",
-      "date": "2026-12-17T10:35",
-      "cat": "tin-tuc-su-kien",
-      "catName": "Tin tức – Sự kiện",
-      "url": "https://camau.gov.vn/tin-tuc-su-kien/pho-bi-thu-tinh-uy-ho-thanh-thuy-khao-sat-ha-tang-do-thi-phuong-bac-lieu-308741"
     }
   ],
   "tourism": [
