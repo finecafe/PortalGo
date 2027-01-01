@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:57:30.326Z",
+  "updatedAt": "2027-01-01T08:21:35.764Z",
   "source": "https://camau.gov.vn",
   "news": [
     {
@@ -21,6 +21,26 @@
       "cat": "tin-van",
       "catName": "",
       "url": "https://camau.gov.vn/tin-van/theo-thong-bao-cua-chu-tich-ubnd-tinh-can-bo-cong-chuc-vien-chuc-luc-luong-vu-trang-va-nguoi-lao-308978"
+    },
+    {
+      "id": "309314",
+      "title": "Rực rỡ sắc màu nghệ thuật chào năm mới 2027",
+      "summary": "Tối 31/12/2026, tại Quảng trường Phan Ngọc Hiển (phường An Xuyên) và Quảng trường Hùng Vương (phường Bạc Liêu), chương trình nghệ thuật chào năm mới 2027 với chủ đề “Xuân sắc Cà Mau” đã diễn ra trong không khí vui tươi, rộn ràng, thu hút đông đảo người dân đến thưởng thức.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2027/1/DSC05089_wm.639343908579822579.jpg",
+      "date": "2027-01-01T07:00",
+      "cat": "van-hoa-xa-hoi",
+      "catName": "Văn hóa – Xã hội",
+      "url": "https://camau.gov.vn/van-hoa-xa-hoi/ruc-ro-sac-mau-nghe-thuat-chao-nam-moi-2027-309314"
+    },
+    {
+      "id": "309315",
+      "title": "Họp mặt cán bộ nguyên thành viên cấp ủy tỉnh qua các thời kỳ",
+      "summary": "Chiều 31/12/2026, Tỉnh ủy tổ chức họp mặt cán bộ nguyên thành viên cấp ủy tỉnh qua các thời kỳ nhằm thông tin về những kết quả nổi bật trong năm 2026, đồng thời lắng nghe ý kiến đóng góp đối với định hướng phát triển của tỉnh trong thời gian tới.",
+      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2027/1/DSC03083_wm.639343915249291028.jpg",
+      "date": "2027-01-01T06:45",
+      "cat": "tin-tuc-su-kien",
+      "catName": "Tin tức – Sự kiện",
+      "url": "https://camau.gov.vn/tin-tuc-su-kien/hop-mat-can-bo-nguyen-thanh-vien-cap-uy-tinh-qua-cac-thoi-ky-309315"
     },
     {
       "id": "309298",
@@ -1181,26 +1201,6 @@
       "cat": "van-hoa-xa-hoi",
       "catName": "Văn hóa – Xã hội",
       "url": "https://camau.gov.vn/van-hoa-xa-hoi/festival-hoa-da-lat-lan-thu-xi-khai-mac-ngay-20-12-2026-308452"
-    },
-    {
-      "id": "308934",
-      "title": "Xác minh thông tin 16 thí sinh có bài thi tốt về giáo dục nghề nghiệp",
-      "summary": "Trưởng ban Tổ chức Cuộc thi trực tuyến “Tìm hiểu chính sách pháp luật về giáo dục nghề nghiệp” năm 2026 thông báo danh sách 16 thí sinh có bài dự thi tốt. Theo thông báo, các thí sinh trong danh sách được đề nghị cung cấp thông tin để đối chiếu, xác minh trước khi xem xét công nhận kết quả đạt giải.",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/212.639335521461738364.jpg",
-      "date": "2026-12-19T16:04",
-      "cat": "tin-tuc-su-kien",
-      "catName": "Tin tức – Sự kiện",
-      "url": "https://camau.gov.vn/tin-tuc-su-kien/xac-minh-thong-tin-16-thi-sinh-co-bai-thi-tot-ve-giao-duc-nghe-nghiep-308934"
-    },
-    {
-      "id": "308832",
-      "title": "Hoàn thiện hạ tầng và dữ liệu số trong triển khai Nghị quyết số 57-NQ/TW",
-      "summary": "Sáng 19/12, Bí thư Tỉnh ủy Nguyễn Hồ Hải, Phó Bí thư Tỉnh ủy Huỳnh Quốc Việt và Phó Bí thư Tỉnh ủy, Chủ tịch UBND tỉnh Lữ Quang Ngời cùng chủ trì hội nghị tổng kết thực hiện Nghị quyết số 57-NQ/TW năm 2026. Hội nghị xác định hoàn thiện hạ tầng và dữ liệu số là một trong những nhiệm vụ trọng tâm năm ",
-      "image": "https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/1/tintuc/2026/12/25_wm.639332901481343283.jpg",
-      "date": "2026-12-19T15:18",
-      "cat": "trang-chuyen-doi-so",
-      "catName": "",
-      "url": "https://camau.gov.vn/trang-chuyen-doi-so/hoan-thien-ha-tang-va-du-lieu-so-trong-trien-khai-nghi-quyet-so-57-nq-tw-308832"
     }
   ],
   "tourism": [
